@@ -68,7 +68,7 @@ function calcularPresupuesto() {
     }
 
     let totalConIVA = subtotal * IVA;
-    console.log("LOG: IVA aplicado (21%): +$" + (totalConIVA - subtotal).toFixed(2));
+    console.log("LOG: IVA aplicado (19%): +$" + (totalConIVA - subtotal).toFixed(2));
     console.log("LOG: Total final con IVA: $" + totalConIVA.toFixed(2));
     
     // Retornar objeto con todos los datos
@@ -102,7 +102,7 @@ function mostrarTicketFinal(datosCompra) {
         mensaje += "Subtotal con descuento: $" + (datosCompra.subtotal - datosCompra.descuento).toFixed(2) + "\n";
     }
     
-    mensaje += "IVA (21%): $" + ((datosCompra.total / IVA) * (IVA - 1)).toFixed(2) + "\n";
+    mensaje += "IVA (19%): $" + ((datosCompra.total / IVA) * (IVA - 1)).toFixed(2) + "\n";
     mensaje += "━━━━━━━━━━━━━━━━━━━━━━━━\n";
     mensaje += "TOTAL A PAGAR: $" + datosCompra.total.toFixed(2) + "\n";
     mensaje += "━━━━━━━━━━━━━━━━━━━━━━━━\n\n";
