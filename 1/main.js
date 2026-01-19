@@ -67,7 +67,7 @@ function calcularPresupuesto() {
     console.log("LOG: IVA aplicado (19%): +$" + (totalConIVA - subtotal).toFixed(2));
     console.log("LOG: Total final con IVA: $" + totalConIVA.toFixed(2));
     
-    // Retornar objeto con todos los datos
+    // muestra los datos de la compra
     return {
         total: totalConIVA,
         subtotal: subtotal + montoDescuento,
