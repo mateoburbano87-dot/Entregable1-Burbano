@@ -1,6 +1,6 @@
 // Simulador de compras de Toman_Tech
 
-// --- 1. DECLARACIÓN DE VARIABLES Y CONSTANTES ---
+//DECLARACIÓN DE VARIABLES Y CONSTANTES 
 const IVA = 1.19;
 const DESCUENTO_VIP = 0.15; // 15% de descuento
 let nombresProductos = [];  // Array para guardar nombres
