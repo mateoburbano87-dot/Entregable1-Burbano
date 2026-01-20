@@ -18,7 +18,7 @@ function cargarProductos() {
         
         //Validar que no cancele o deje vacío
         if (nombre === null || nombre.trim() === "") {
-            alert("⚠️ Debe ingresar un nombre válido.");
+            alert("Debe ingresar un nombre válido.");
             continue;
         }
 
@@ -26,9 +26,9 @@ function cargarProductos() {
 
         // CONDICIONAL: Validar que el precio sea válido
         if (isNaN(precio) || precio <= 0) {
-            alert("⚠️ Precio no válido. Intente de nuevo.");
+            alert("Precio no válido. Intente de nuevo.");
         } else {
-            // Agerag el nombre y precio del producto a los arrays
+            // Agregar el nombre y precio del producto a los arrays
             nombresProductos.push(nombre);
             preciosProductos.push(precio);
             console.log("LOG: Producto '" + nombre + "' añadido con precio $" + precio);
@@ -58,7 +58,7 @@ function calcularPresupuesto() {
         subtotal = subtotal - montoDescuento;
         console.log("LOG: Descuento aplicado: -$" + montoDescuento.toFixed(2));
         console.log("LOG: Nuevo subtotal: $" + subtotal.toFixed(2));
-        alert("✅ Código aplicado. Se descontó $" + montoDescuento.toFixed(2) + " (15%)");
+        alert("Código aplicado. Se descontó $" + montoDescuento.toFixed(2) + " (15%)");
     } else {
         console.log("LOG: No se aplicó descuento.");
     }
